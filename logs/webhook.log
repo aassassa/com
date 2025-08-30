@@ -1,0 +1,30 @@
+[2025-08-26 18:48:27] Données reçues: {"phone":"+212665449486","text":"Bonjour, je voudrais des informations sur vos services","name":"Ahmed Test"}
+[2025-08-26 18:48:27] Message reçu de +212665449486: Bonjour, je voudrais des informations sur vos services
+[2025-08-26 18:48:27] Nouveau contact créé: ID 3
+[2025-08-26 18:48:27] Nouvelle conversation créée: ID 3
+[2025-08-26 18:48:27] Message enregistré: ID 5, Conversation 3
+[2025-08-26 18:48:29] Données reçues: {"phone":"+212665449486","text":"Quels sont vos tarifs ?","name":"Ahmed Test"}
+[2025-08-26 18:48:29] Message reçu de +212665449486: Quels sont vos tarifs ?
+[2025-08-26 18:48:29] Contact existant trouvé: ID 3
+[2025-08-26 18:48:29] Conversation existante utilisée: ID 3
+[2025-08-26 18:48:29] Message enregistré: ID 6, Conversation 3
+[2025-08-26 18:48:31] Données reçues: {"phone":"+33123456789","text":"Salut ! Comment \u00e7a va ?","name":"Marie Client"}
+[2025-08-26 18:48:31] Message reçu de +33123456789: Salut ! Comment ça va ?
+[2025-08-26 18:48:31] Nouveau contact créé: ID 4
+[2025-08-26 18:48:31] Nouvelle conversation créée: ID 4
+[2025-08-26 18:48:31] Message enregistré: ID 7, Conversation 4
+[2025-08-26 18:48:36] Données reçues: {"phone":"+212665449486","text":"Bonjour, je voudrais des informations sur vos services","name":"Ahmed Test"}
+[2025-08-26 18:48:36] Message reçu de +212665449486: Bonjour, je voudrais des informations sur vos services
+[2025-08-26 18:48:36] Contact existant trouvé: ID 3
+[2025-08-26 18:48:36] Conversation existante utilisée: ID 3
+[2025-08-26 18:48:36] Message enregistré: ID 8, Conversation 3
+[2025-08-26 18:48:38] Données reçues: {"phone":"+212665449486","text":"Quels sont vos tarifs ?","name":"Ahmed Test"}
+[2025-08-26 18:48:38] Message reçu de +212665449486: Quels sont vos tarifs ?
+[2025-08-26 18:48:38] Contact existant trouvé: ID 3
+[2025-08-26 18:48:38] Conversation existante utilisée: ID 3
+[2025-08-26 18:48:38] Message enregistré: ID 9, Conversation 3
+[2025-08-26 18:48:40] Données reçues: {"phone":"+33123456789","text":"Salut ! Comment \u00e7a va ?","name":"Marie Client"}
+[2025-08-26 18:48:40] Message reçu de +33123456789: Salut ! Comment ça va ?
+[2025-08-26 18:48:40] Contact existant trouvé: ID 4
+[2025-08-26 18:48:40] Conversation existante utilisée: ID 4
+[2025-08-26 18:48:40] Message enregistré: ID 10, Conversation 4
